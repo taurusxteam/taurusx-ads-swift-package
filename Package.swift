@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "TaurusxAdsSDK",
-            url: "https://github.com/taurusxteam/taurusx-ads-swift-package/releases/download/1.19.2/TaurusxAdsSDK.zip",
-            checksum: "9e3c6b23ca099c10f11bf5c8cbede7bf12b0e861d059ac5e13c8f207d60af86a"
+            url: "https://github.com/taurusxteam/taurusx-ads-swift-package/releases/download/1.20.2/TaurusxAdsSDK.zip",
+            checksum: "bd1d4b2cb540abc24eca01cd166c07de85b3d1b0dfaa48bf31d02ec73dcb1bcd"
         )
     ]
 )
